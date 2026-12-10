@@ -1,2 +1,2 @@
-# FREE-CONNECT
-Free V2Ray Configuration Manager
+https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/best59_base64.txt
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt
