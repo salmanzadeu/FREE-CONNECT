@@ -277,8 +277,13 @@ def make_config(outbound):
     }
 
 
+
 def test_config(uri, index):
     process = None
+    timings = []
+
+    test_url = "https://speed.cloudflare.com/__down?bytes=262144"
+    expected_size = 262144
 
     try:
         outbound = uri_config(uri)
@@ -297,28 +302,76 @@ def test_config(uri, index):
             stderr=subprocess.DEVNULL
         )
 
-        time.sleep(2)
+        # Wait for the local SOCKS port
+        ready = False
 
-        start = time.time()
+        for _ in range(20):
+            if process.poll() is not None:
+                raise Exception("Xray stopped unexpectedly")
 
-        result = subprocess.run(
-            [
-                "curl", "-sS", "-o", "/dev/null",
-                "-w", "%{http_code}",
-                "--max-time", str(TIMEOUT),
-                "--socks5-hostname",
-                f"127.0.0.1:{SOCKS_PORT}",
-                TEST_URL
-            ],
-            capture_output=True,
-            text=True,
-            timeout=TIMEOUT + 3
-        )
+            try:
+                with socket.create_connection(
+                    ("127.0.0.1", SOCKS_PORT),
+                    timeout=1
+                ):
+                    ready = True
+                    break
+            except OSError:
+                time.sleep(0.5)
 
-        elapsed = round((time.time() - start) * 1000)
+        if not ready:
+            raise Exception("SOCKS proxy not ready")
 
-        if result.returncode == 0 and result.stdout.strip() == "204":
-            return elapsed
+        # Three real download tests
+        for attempt in range(3):
+            output_file = f"/tmp/fc4_{index}_{attempt}.bin"
+
+            start = time.time()
+
+            result = subprocess.run(
+                [
+                    "curl",
+                    "-sS",
+                    "-L",
+                    "-o", output_file,
+                    "-w", "%{http_code}",
+                    "--connect-timeout", "8",
+                    "--max-time", str(TIMEOUT),
+                    "--socks5-hostname",
+                    f"127.0.0.1:{SOCKS_PORT}",
+                    test_url
+                ],
+                capture_output=True,
+                text=True,
+                timeout=TIMEOUT + 5
+            )
+
+            elapsed = round((time.time() - start) * 1000)
+
+            size = (
+                os.path.getsize(output_file)
+                if os.path.exists(output_file)
+                else 0
+            )
+
+            if os.path.exists(output_file):
+                os.remove(output_file)
+
+            if (
+                result.returncode != 0
+                or result.stdout.strip() != "200"
+                or size < expected_size
+            ):
+                print(
+                    f"FAILED download test {attempt + 1}: "
+                    f"HTTP={result.stdout.strip()}, SIZE={size}"
+                )
+                return None
+
+            timings.append(elapsed)
+
+        # Average time for three successful downloads
+        return round(sum(timings) / len(timings))
 
     except Exception as e:
         print("Test error:", str(e)[:100])
@@ -332,6 +385,7 @@ def test_config(uri, index):
                 process.kill()
 
     return None
+
 
 
 def main():
