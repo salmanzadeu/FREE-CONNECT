@@ -25,12 +25,21 @@ jobs:
       - name: Run FREE CONNECT
         run: python engine.py
 
-      - name: Save results
-        run: |
-          git config user.name "FREE CONNECT Bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output/
-          git diff --cached --quiet || (
-            git commit -m "Update FREE CONNECT subscriptions" &&
-            git push
-          )
+        - name: Save results
+          run: |
+            git config user.name "FREE CONNECT Bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+            git add output/
+
+            if ! git diff --cached --quiet; then
+              git commit -m "Update FREE CONNECT subscriptions"
+
+              git fetch origin "${GITHUB_REF_NAME}"
+              git rebase "origin/${GITHUB_REF_NAME}"
+
+              git push origin "HEAD:${GITHUB_REF_NAME}"
+            else
+              echo "No changes to save"
+            fi
+
