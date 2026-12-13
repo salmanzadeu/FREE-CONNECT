@@ -14,8 +14,8 @@ REPO_API = "https://api.github.com/repos/XTLS/Xray-core/releases/latest"
 SOURCES_FILE = "sources.txt"
 OUTPUT_DIR = "output"
 
-MAX_TEST = 60
-MAX_OUTPUT = 30
+MAX_TEST = 100
+MAX_OUTPUT = 10
 TIMEOUT = 12
 TEST_URL = "https://www.gstatic.com/generate_204"
 SOCKS_PORT = 10808
