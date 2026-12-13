@@ -34,29 +34,31 @@ def fetch(url):
 
 def download_xray():
     print("Downloading Xray...")
+
+    url = (
+        "https://github.com/XTLS/Xray-core/"
+        "releases/latest/download/Xray-linux-64.zip"
+    )
+
     req = urllib.request.Request(
-        REPO_API,
+        url,
         headers={"User-Agent": "FREE-CONNECT-V4"}
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        release = json.loads(r.read())
 
-    asset = next(
-        a for a in release["assets"]
-        if a["name"] == "Xray-linux-64.zip"
-    )
-
-    zip_data = urllib.request.urlopen(
-        asset["browser_download_url"], timeout=60
-    ).read()
+    with urllib.request.urlopen(req, timeout=120) as r:
+        zip_data = r.read()
 
     with open("xray.zip", "wb") as f:
         f.write(zip_data)
 
     with zipfile.ZipFile("xray.zip") as z:
+        if "xray" not in z.namelist():
+            raise Exception("Xray executable not found in ZIP file")
+
         z.extract("xray", ".")
 
     os.chmod("xray", 0o755)
+
     print("Xray ready")
 
 
