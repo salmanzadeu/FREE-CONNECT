@@ -664,8 +664,8 @@ def main():
         f.write(
             f"Success rate: {success_percent:.1f}%\n"
         )
-        f.write(f"Average speed: {average_speed} ms\n")
-        f.write(f"Median speed: {median_speed} ms\n\n")
+        f.write(f"Average test time: {average_speed} ms\n")
+        f.write(f"Median test time: {median_speed} ms\n\n")
 
         f.write("RANKED CONFIGURATIONS\n")
         f.write("---------------------\n")
