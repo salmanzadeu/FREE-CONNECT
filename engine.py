@@ -14,11 +14,36 @@ REPO_API = "https://api.github.com/repos/XTLS/Xray-core/releases/latest"
 SOURCES_FILE = "sources.txt"
 OUTPUT_DIR = "output"
 
-MAX_TEST = 100
-MAX_OUTPUT = 10
-TIMEOUT = 12
-TEST_URL = "https://www.gstatic.com/generate_204"
+MAX_TEST = 150
+MAX_OUTPUT = 30
+TIMEOUT = 6
 SOCKS_PORT = 10808
+
+TEST_ROUNDS = 2
+TARGET_TIMEOUT = 6
+
+TEST_TARGETS = [
+    {
+        "name": "Google",
+        "url": "https://www.gstatic.com/generate_204",
+        "expected_status": "204",
+        "min_size": 0
+    },
+    {
+        "name": "Cloudflare",
+        "url": "https://cp.cloudflare.com/generate_204",
+        "expected_status": "204",
+        "min_size": 0
+    },
+    {
+        "name": "Cloudflare Download",
+        "url": "https://speed.cloudflare.com/__down?bytes=262144",
+        "expected_status": "200",
+        "min_size": 235930
+    }
+]
+
+
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
