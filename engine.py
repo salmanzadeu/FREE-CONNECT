@@ -190,7 +190,7 @@ def uri_config(uri):
     p = urlparse(uri)
     scheme = p.scheme.lower()
     query = parse_qs(p.query)
-    if scheme == "ss":
+        if scheme == "ss":
         address = None
         port = None
     else:
@@ -269,15 +269,12 @@ def uri_config(uri):
             "streamSettings": stream
         }
 
-          if scheme == "ss":
+    if scheme == "ss":
         netloc = p.netloc
 
         try:
             if "@" in netloc:
-                # SIP002 format
                 userinfo, server_part = netloc.rsplit("@", 1)
-
-                # Decode Base64 userinfo if needed
                 userinfo = unquote(userinfo)
 
                 if ":" not in userinfo:
@@ -288,7 +285,6 @@ def uri_config(uri):
                     userinfo = decoded
 
             else:
-                # Legacy Base64 format
                 decoded = base64.urlsafe_b64decode(
                     netloc + "=" * (-len(netloc) % 4)
                 ).decode("utf-8")
@@ -328,6 +324,7 @@ def uri_config(uri):
             }
         }
 
+    raise ValueError("Unsupported protocol")
 
 def make_config(outbound):
     return {
