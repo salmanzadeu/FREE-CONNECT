@@ -495,99 +495,54 @@ def test_config(uri, index):
             os.remove(config_file)
 
 
+
 def main():
+    print("FREE CONNECT V5")
+    print("================")
+
     download_xray()
 
     configs = collect_configs()
-    total_candidates = len(configs)
-    print("Candidates found:", total_candidates)
+
+    print("Total unique candidates:", len(configs))
 
     configs = configs[:MAX_TEST]
-    tested = []
+    print("Candidates to test:", len(configs))
+
+    working = []
 
     for i, uri in enumerate(configs):
-        print(f"Testing {i + 1}/{len(configs)}")
+        print(f"\nTesting {i + 1}/{len(configs)}")
 
         result = test_config(uri, i)
 
-      
-        tested.append(result)
+        if result is not None:
+            working.append({
+                "uri": uri,
+                "score": result["score"],
+                "success_rate": result["success_rate"],
+                "avg_ms": result["avg_ms"],
+                "stability": result["stability"]
+            })
 
-        if result["successes"] > 0:
             print(
-                "WORKING:",
-                result["successes"],
-                "/",
-                result["checks"],
-                "| Average:",
-                result["average_ms"],
-                "ms"
+                f"WORKING | Score: {result['score']} "
+                f"| Success: {result['success_rate']}% "
+                f"| Average: {result['avg_ms']} ms"
             )
         else:
             print("FAILED")
 
-
-
-    # فقط کانفیگ‌هایی که حداقل یک آزمایش موفق دارند
-    working = [
-        item for item in tested
-        if item["average_ms"] is not None
-    ]
-
-    if working:
-        fastest = min(item["average_ms"] for item in working)
-
-        for item in working:
-            times = [
-                r["elapsed_ms"]
-                for r in item["results"]
-                if r["success"]
-            ]
-
-            avg = item["average_ms"]
-
-            # پایداری بر اساس پراکندگی زمان پاسخ‌ها
-            # پایداری بر اساس پراکندگی زمان پاسخ‌ها
-            if len(times) >= 2 and avg > 0:
-                variance = sum(
-                    (t - avg) ** 2 for t in times
-                ) / len(times)
-
-                std_dev = variance ** 0.5
-                cv = std_dev / avg
-                stability = 1 / (1 + cv)
-
-            elif len(times) == 1:
-                stability = 0.5
-
-            else:
-                stability = 0.0
-            success_score = (
-                item["success_ratio"] * 50
-            )
-
-            speed_score = (
-                (fastest / avg) * 30
-                if avg > 0 else 0
-            )
-
-            stability_score = stability * 20
-
-            item["score"] = round(
-                success_score
-                + speed_score
-                + stability_score,
-                2
-            )
-
-        working.sort(
-            key=lambda item: item["score"],
-            reverse=True
+    working.sort(
+        key=lambda x: (
+            -x["score"],
+            x["avg_ms"]
         )
+    )
 
     selected = working[:MAX_OUTPUT]
 
-    # خروجی کانفیگ‌های برتر
+    # Save best configurations
     with open(
         f"{OUTPUT_DIR}/subscription.txt",
         "w",
@@ -597,84 +552,40 @@ def main():
             "\n".join(item["uri"] for item in selected)
         )
 
-    # محاسبات گزارش
-    all_checks = sum(
-        item["checks"] for item in tested
-    )
-
-    all_successes = sum(
-        item["successes"] for item in tested
-    )
-
-    success_percent = (
-        all_successes / all_checks * 100
-        if all_checks else 0
-    )
-
-    averages = sorted(
-        item["average_ms"] for item in working
-    )
-
-    average_speed = (
-        round(sum(averages) / len(averages))
-        if averages else 0
-    )
-
-    median_speed = 0
-    if averages:
-        middle = len(averages) // 2
-        if len(averages) % 2:
-            median_speed = averages[middle]
-        else:
-            median_speed = round(
-                (averages[middle - 1] + averages[middle]) / 2
-            )
-
-    # تولید گزارش
+    # Save detailed report
     with open(
         f"{OUTPUT_DIR}/report.txt",
         "w",
         encoding="utf-8"
     ) as f:
-        f.write("FREE CONNECT V5 - TEST REPORT\n")
-        f.write("=============================\n\n")
 
-        f.write(f"Candidates found: {total_candidates}\n")
-        f.write(f"Candidates tested: {len(configs)}\n")
-        f.write(f"Working configs: {len(working)}\n")
-        f.write(f"Selected configs: {len(selected)}\n")
-        f.write(f"Total checks: {all_checks}\n")
-        f.write(f"Successful checks: {all_successes}\n")
-        f.write(
-            f"Success rate: {success_percent:.1f}%\n"
-        )
-        f.write(f"Average test time: {average_speed} ms\n")
-        f.write(f"Median test time: {median_speed} ms\n\n")
+        f.write("FREE CONNECT V5 - MULTI TARGET TEST\n")
+        f.write("===================================\n")
 
-        f.write("RANKED CONFIGURATIONS\n")
-        f.write("---------------------\n")
+        f.write(f"Total candidates: {len(configs)}\n")
+        f.write(f"Working tunnels: {len(working)}\n")
+        f.write(f"Selected tunnels: {len(selected)}\n\n")
+
+        f.write("TOP CONFIGURATIONS\n")
+        f.write("------------------\n")
 
         for rank, item in enumerate(selected, 1):
             f.write(
-                f"{rank}. Score: {item['score']} | "
-                f"Average: {item['average_ms']} ms | "
-                f"Success: {item['successes']}/"
-                f"{item['checks']}\n"
+                f"\nRank: {rank}\n"
+                f"Score: {item['score']}\n"
+                f"Success rate: {item['success_rate']}%\n"
+                f"Average latency: {item['avg_ms']} ms\n"
+                f"Stability: {item['stability']} ms\n"
+                f"Config: {item['uri']}\n"
             )
 
-        f.write("\nALL TESTED CONFIGURATIONS\n")
-        f.write("------------------------\n")
-
-        for item in tested:
-            f.write(
-                f"Checks: {item['checks']} | "
-                f"Successes: {item['successes']} | "
-                f"Average: {item['average_ms']} ms | "
-                f"URI: {item['uri'][:100]}\n"
-            )
-
-    print("FREE CONNECT V5 completed")
+    print("\n==============================")
+    print("FREE CONNECT V5 COMPLETED")
+    print("==============================")
+    print("Candidates:", len(configs))
+    print("Working:", len(working))
     print("Selected:", len(selected))
+    print("Output:", OUTPUT_DIR)
 
 
 if __name__ == "__main__":
