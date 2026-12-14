@@ -347,33 +347,40 @@ def make_config(outbound):
 
 
 
+
 def test_config(uri, index):
+    import statistics
+
     process = None
     results = []
-    config_file = f"/tmp/fcv5_{index}.json"
-    success_count = 0
-    check_count = 0
+
+    targets = [
+        ("Google", "https://www.google.com/generate_204"),
+        ("YouTube", "https://www.youtube.com/generate_204"),
+        ("Telegram", "https://telegram.org/")
+    ]
 
     try:
-        # ساخت تنظیمات Xray برای کانفیگ
         outbound = uri_config(uri)
         outbound["tag"] = "proxy"
-        config = make_config(outbound)
 
-        with open(config_file, "w", encoding="utf-8") as f:
+        config = make_config(outbound)
+        filename = f"/tmp/fcv5_{index}.json"
+
+        with open(filename, "w") as f:
             json.dump(config, f)
 
         process = subprocess.Popen(
-            ["./xray", "run", "-c", config_file],
+            ["./xray", "run", "-c", filename],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL
         )
 
-        # انتظار برای آماده‌شدن SOCKS
         ready = False
+
         for _ in range(20):
             if process.poll() is not None:
-                raise Exception("Xray stopped unexpectedly")
+                raise Exception("Xray stopped")
 
             try:
                 with socket.create_connection(
@@ -385,125 +392,102 @@ def test_config(uri, index):
                 time.sleep(0.5)
 
         if not ready:
-            raise Exception("SOCKS proxy not ready")
+            raise Exception("SOCKS not ready")
 
-        # آزمایش مقصدها در دو دور
-        for round_number in range(1, TEST_ROUNDS + 1):
-            round_successes = 0
-
-            for target in TEST_TARGETS:
-                check_count += 1
-                output_file = (
-                    f"/tmp/fcv5_{index}_{round_number}_"
-                    f"{check_count}.bin"
-                )
-
-                start = time.monotonic()
-                status = ""
-                size = 0
-                error = ""
+        for round_no in range(2):
+            for name, url in targets:
+                start = time.time()
 
                 try:
                     result = subprocess.run(
                         [
                             "curl", "-sS", "-L",
-                            "-o", output_file,
+                            "-o", "/dev/null",
                             "-w", "%{http_code}",
-                            "--connect-timeout", str(TARGET_TIMEOUT),
-                            "--max-time", str(TARGET_TIMEOUT),
+                            "--connect-timeout", "8",
+                            "--max-time", str(TIMEOUT),
                             "--socks5-hostname",
                             f"127.0.0.1:{SOCKS_PORT}",
-                            target["url"]
+                            url
                         ],
                         capture_output=True,
                         text=True,
-                        timeout=TARGET_TIMEOUT + 3
+                        timeout=TIMEOUT + 3
                     )
 
-                    status = result.stdout.strip()
+                    elapsed = time.time() - start
+                    code = result.stdout.strip()
 
-                    if os.path.exists(output_file):
-                        size = os.path.getsize(output_file)
+                    if name in ("Google", "YouTube"):
+                        success = code == "204"
+                    else:
+                        success = (
+                            code.isdigit()
+                            and 200 <= int(code) < 400
+                        )
 
-                    elapsed = round(
-                        (time.monotonic() - start) * 1000
-                    )
+                    results.append({
+                        "target": name,
+                        "success": success,
+                        "time": elapsed
+                    })
 
-                    success = (
-                        result.returncode == 0
-                        and status == target["expected_status"]
-                        and size >= target["min_size"]
-                    )
+                except Exception:
+                    results.append({
+                        "target": name,
+                        "success": False,
+                        "time": TIMEOUT
+                    })
 
-                except Exception as e:
-                    elapsed = round(
-                        (time.monotonic() - start) * 1000
-                    )
-                    success = False
-                    error = str(e)[:120]
-
-                finally:
-                    if os.path.exists(output_file):
-                        os.remove(output_file)
-
-                if success:
-                    success_count += 1
-                    round_successes += 1
-
-                results.append({
-                    "round": round_number,
-                    "target": target["name"],
-                    "success": success,
-                    "elapsed_ms": elapsed,
-                    "http_status": status,
-                    "size": size,
-                    "error": error
-                })
-
-            # اگر در دور اول هیچ مقصدی پاسخ نداد،
-            # ادامه آزمایش این کانفیگ را متوقف می‌کنیم.
-            if round_number == 1 and round_successes == 0:
-                break
-
-        successful_times = [
-            item["elapsed_ms"]
-            for item in results
-            if item["success"]
+        successful = [
+            r for r in results if r["success"]
         ]
 
-        average_ms = (
-            round(sum(successful_times) / len(successful_times))
-            if successful_times else None
+        success_rate = len(successful) / len(results)
+
+        if not successful:
+            return None
+
+        avg_time = statistics.mean(
+            r["time"] for r in successful
+        )
+
+        stability = (
+            statistics.pstdev(
+                [r["time"] for r in successful]
+            ) if len(successful) > 1 else 0
+        )
+
+        speed_score = max(
+            0, 1 - avg_time / TIMEOUT
+        )
+
+        stability_score = max(
+            0, 1 - stability / TIMEOUT
+        )
+
+        score = (
+            success_rate * 50
+            + speed_score * 30
+            + stability_score * 20
         )
 
         return {
-            "uri": uri,
-            "checks": check_count,
-            "successes": success_count,
-            "success_ratio": (
-                success_count / check_count
-                if check_count else 0
-            ),
-            "average_ms": average_ms,
-            "results": results
+            "score": round(score, 2),
+            "success_rate": round(success_rate * 100, 1),
+            "avg_ms": round(avg_time * 1000),
+            "stability": round(stability * 1000)
         }
 
     except Exception as e:
-        return {
-            "uri": uri,
-            "checks": check_count,
-            "successes": success_count,
-            "success_ratio": 0,
-            "average_ms": None,
-            "results": results,
-            "error": str(e)[:150]
-        }
+        print("Test error:", str(e)[:100])
+        return None
 
     finally:
         if process:
             process.terminate()
             try:
-                process.wait(timeout=3)
+                process.wait(timeout=2)
             except Exception:
                 process.kill()
 
