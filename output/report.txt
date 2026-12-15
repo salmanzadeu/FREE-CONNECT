@@ -1,78 +1,29 @@
 FREE CONNECT V5 - MULTI TARGET TEST
 ===================================
 Total candidates: 150
-Working tunnels: 10
-Selected tunnels: 10
+Working tunnels: 3
+Selected tunnels: 3
 
 TOP CONFIGURATIONS
 ------------------
 
 Rank: 1
-Score: 96.83
+Score: 97.27
 Success rate: 100.0%
-Average latency: 512 ms
-Stability: 182 ms
+Average latency: 436 ms
+Stability: 166 ms
 Config: vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.114.98.0:443?security=tls&type=ws&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&sni=youtube-user1980ai.894565.xyz&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#F%26F%20US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%2044F2B2%20%7C%20470e3b
 
 Rank: 2
-Score: 96.49
+Score: 97.26
 Success rate: 100.0%
-Average latency: 559 ms
-Stability: 216 ms
+Average latency: 429 ms
+Stability: 177 ms
 Config: vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.114.98.0:443?security=tls&type=ws&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&sni=youtube-user1980ai.894565.xyz&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&headerType=none#F%26F%20%5Bopenproxylist.com%5D%20US%2016255403%20%7C%2032fab2
 
 Rank: 3
-Score: 94.58
+Score: 85.11
 Success rate: 100.0%
-Average latency: 866 ms
-Stability: 328 ms
-Config: trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1
-
-Rank: 4
-Score: 94.06
-Success rate: 100.0%
-Average latency: 1119 ms
-Stability: 105 ms
-Config: trojan://PogNeek8Yh2tkoL-SPqroS86LVUMRXj3@151.115.101.142:443?security=tls&fp=firefox&sni=static.24ip.me&alpn=h2,http/1.1
-
-Rank: 5
-Score: 92.68
-Success rate: 100.0%
-Average latency: 992 ms
-Stability: 709 ms
-Config: trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&allowInsecure=1
-
-Rank: 6
-Score: 90.99
-Success rate: 100.0%
-Average latency: 1300 ms
-Stability: 755 ms
-Config: trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click
-
-Rank: 7
-Score: 90.13
-Success rate: 100.0%
-Average latency: 1388 ms
-Stability: 878 ms
-Config: trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&allowInsecure=1
-
-Rank: 8
-Score: 83.46
-Success rate: 100.0%
-Average latency: 2697 ms
-Stability: 916 ms
+Average latency: 2172 ms
+Stability: 1210 ms
 Config: vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@188.114.98.0:443?security=tls&type=ws&host=qqg.bsbb.cc&path=%2Fvless&sni=qqg.bsbb.cc&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&headerType=none#F%26F%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D%20%7C%20078b2d
-
-Rank: 9
-Score: 83.41
-Success rate: 83.3%
-Average latency: 1155 ms
-Stability: 746 ms
-Config: trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&allowInsecure=1
-
-Rank: 10
-Score: 83.34
-Success rate: 100.0%
-Average latency: 2092 ms
-Stability: 1861 ms
-Config: trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&allowInsecure=1
