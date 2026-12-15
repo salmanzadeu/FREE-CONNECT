@@ -1,39 +1,39 @@
 FREE CONNECT V3
 ====================
-Candidates: 2059
+Candidates: 2003
 Unique tested: 600
-TCP reachable: 590
+TCP reachable: 592
 Selected: 30
 Test rounds: 2
 Note: GitHub runner test, not SIM/Wi-Fi test.
 
-1. 1 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.230.179:443/?type=tcp&security=tls
-2. 1 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.59.61:443/?type=ws&host=in.ylks.xyz&path=%2F&security=tls&sni=in.ylks.xyz
-3. 1 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.244.126:443/?type=tcp&security=tls&allowInsecure=1
-4. 1 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.244.163:443/?type=tcp&security=tls
-5. 1 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.193.231:443/?type=tcp&security=tls&allowInsecure=1
-6. 1 ms | 2/2 success | trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.143:443?host=109hzdgypyx2.global.ssl.fastly.net&amp;mode=auto&amp;path=%2F&amp;pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&amp;sni=office.net&amp;type=xhttp
-7. 1 ms | 2/2 success | trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net
-8. 1 ms | 2/2 success | trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?fp=chrome&amp;host=0yh5fx0h24pv.global.ssl.fastly.net&amp;mode=auto&amp;path=%2F&amp;pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&amp;sni=office.net&amp;type=xhttp
-9. 1 ms | 2/2 success | trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.223:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=8ffnoqoxjjfr.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net
-10. 1 ms | 2/2 success | trojan://RV%3CoAVP5SBk%25Q%40jE@104.21.32.1:2096/?type=ws&host=joinmahdiserver-484.pages.dev&security=tls&sni=JoInmaHdiservER-484.pagEs.DeV
-11. 1 ms | 2/2 success | trojan://SSorg@206.238.236.37:2096/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me&allowInsecure=1
-12. 1 ms | 2/2 success | trojan://TUFfeTYV56@104.21.112.1:2096/?type=httpupgrade&host=esna.twn24.ir&path=%2F%3Fed%3D2048&security=tls&sni=esna.twn24.ir
-13. 1 ms | 2/2 success | trojan://Trojan-Hqv2rayNG@151.101.130.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&path=%2F&security=tls&sni=speedtest.net
-14. 1 ms | 2/2 success | trojan://Trojan-Hqv2rayNG@151.101.66.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&security=tls&sni=speedtest.net
-15. 1 ms | 2/2 success | trojan://Watashi_VPN@104.27.7.142:2053/?type=ws&host=t-watashi-r-jacket-o-people-jan.watashi-java.ir&path=%2F%3FTM%40AZARBAYJAB1%2BTM%40AZARBAYJAB1%2B%40AZARBAYJAB1&security=tls&sni=t-watashi-r-jacket-o-people-jan.watashi-java.ir&fp=chrome
-16. 1 ms | 2/2 success | trojan://Z-jckziI1rW4yrUMorrv0Q@146.75.59.186:443?path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&host=looasaaaboijji.global.ssl.fastly.net.&type=ws&sni=cdn.akamai.steamstatic.com
-17. 1 ms | 2/2 success | trojan://aq8fDUEzAt@81.28.12.12:443/?type=ws&host=shabshodeporsetare.com&path=%2F13035%2Fhfiid&security=tls&sni=mihanhost.com&alpn=h3%2Ch2%2Chttp%2F1.1&fp=random
-18. 1 ms | 2/2 success | trojan://auto@104.20.18.213:443/?type=ws&host=b96ef9ae.trojanfree-76s.pages.dev&path=%2Fb96ef9ae.trojanfree-76s.pages.dev%2F&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
-19. 1 ms | 2/2 success | trojan://auto@104.20.18.232:443/?type=ws&path=%2Fb96ef9ae.trojanfree-76s.pages.dev%2F&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
-20. 1 ms | 2/2 success | vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@45.12.31.251:8880?security=none&type=ws&host=reedfree8mahsang2.redorg.ir&path=Telegram%40vpnAndroid2%2F%3Fed%3D2560#🔒
-21. 2 ms | 2/2 success | vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@188.114.98.0:443?security=tls&type=ws&host=qqg.bsbb.cc&path=%2Fvless&sni=qqg.bsbb.cc&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&headerType=none#F%26F%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D%20%7C%20078b2d
-22. 2 ms | 2/2 success | trojan://NISHIKUITAN222@162.159.133.206:443/?type=tcp&security=tls&allowInsecure=1
-23. 2 ms | 2/2 success | trojan://NISHIKUITAN222@162.159.138.47:443/?type=tcp&security=tls&allowInsecure=1
-24. 2 ms | 2/2 success | trojan://NISHIKUITAN222@172.64.35.200:443/?type=tcp&security=tls&allowInsecure=1
-25. 2 ms | 2/2 success | trojan://NISHIKUITAN222@172.66.159.193:443/?type=tcp&security=tls
-26. 2 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.148.85:443/?type=tcp&security=tls
-27. 2 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.200.209:443/?type=tcp&security=tls&allowInsecure=1
-28. 2 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.207.210:443/?type=tcp&security=tls&allowInsecure=1
-29. 2 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.49.133:443/?type=tcp&security=tls
-30. 2 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.49.186:443/?type=tcp&security=tls
+1. 6 ms | 2/2 success | vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.114.98.0:443?security=tls&type=ws&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&sni=youtube-user1980ai.894565.xyz&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&headerType=none#F%26F%20%5Bopenproxylist.com%5D%20US%2016255403%20%7C%2032fab2
+2. 6 ms | 2/2 success | trojan://NISHIKUITAN222@172.66.150.227:443/?type=tcp&security=tls&allowInsecure=1
+3. 6 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.113.249:443/?type=tcp&security=tls&allowInsecure=1
+4. 6 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.200.209:443/?type=tcp&security=tls&allowInsecure=1
+5. 6 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.225.193:443/?type=tcp&security=tls
+6. 6 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.49.133:443/?type=tcp&security=tls
+7. 6 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.58.132:443/?type=tcp&security=tls&allowInsecure=1
+8. 6 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.59.202:443/?type=tcp&security=tls
+9. 6 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.59.87:443/?type=tcp&security=tls&allowInsecure=1
+10. 6 ms | 2/2 success | trojan://NISHIKUITAN222@188.114.96.11:443/?type=ws&host=im.ylks.xyz&path=%2F&security=tls&sni=im.ylks.xyz
+11. 6 ms | 2/2 success | trojan://NISHIKUITAN222@188.114.97.167:443/?type=tcp&security=tls&allowInsecure=1
+12. 6 ms | 2/2 success | trojan://NISHIKUITAN222@188.114.97.186:443/?type=tcp&security=tls&allowInsecure=1
+13. 6 ms | 2/2 success | trojan://NISHIKUITAN222@188.114.97.215:443/?type=tcp&security=tls
+14. 6 ms | 2/2 success | trojan://NISHIKUITAN222@188.114.99.33:443/?type=tcp&security=tls&allowInsecure=1
+15. 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.244.42:443/?type=tcp&security=tls&allowInsecure=1
+16. 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.245.186:443/?type=tcp&security=tls&allowInsecure=1
+17. 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.245.96:443/?type=tcp&security=tls&allowInsecure=1
+18. 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.246.185:443/?type=tcp&security=tls&allowInsecure=1
+19. 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.246.234:443/?type=tcp&security=tls
+20. 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.247.234:443/?type=ws&host=im.ylks.xyz&path=%2F&security=tls&sni=im.ylks.xyz
+21. 6 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.211.175:443/?type=tcp&security=tls&allowInsecure=1
+22. 6 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.215.240:443/?type=ws&host=ij.ylks.xyz&path=%2F&security=tls&sni=ij.ylks.xyz
+23. 6 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.217.23:443/?type=tcp&security=tls&allowInsecure=1
+24. 6 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.223.86:443/?type=ws&host=im.ylks.xyz&path=%2F&security=tls&sni=im.ylks.xyz
+25. 6 ms | 2/2 success | trojan://POORIARED@172.67.134.185:443/?type=tcp&security=tls&sni=reDfRee8.REDFree8.ir
+26. 6 ms | 2/2 success | trojan://QTKsqSws9Sgc@104.21.80.1:2087/?type=httpupgrade&host=hamshahri.twn24.ir&path=%2F%F0%9F%86%94%40M3HDIO1&security=tls&sni=hamshahri.twn24.ir
+27. 6 ms | 2/2 success | trojan://QmxV21qnHf@104.21.71.8:443/?type=ws&path=%2F14755%2F%3Fed%3D2048&security=tls&sni=tabnak.ITN24.IR
+28. 6 ms | 2/2 success | trojan://RV%3CoAVP5SBk%25Q%40jE@104.21.64.1:2096/?type=ws&host=joinmahdiserver-484.pages.dev&path=%2FtrJBYdoA2UbPASexk2%3Fed%3D2560&security=tls&sni=JoInmaHdiservER-484.pagEs.DeV
+29. 6 ms | 2/2 success | trojan://SSorg@104.19.60.104:2096/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me
+30. 6 ms | 2/2 success | trojan://SSorg@172.67.198.184:443/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me&allowInsecure=1
