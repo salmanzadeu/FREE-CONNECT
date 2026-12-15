@@ -1,3 +1,4 @@
+
 name: FREE CONNECT Auto Update
 
 on:
@@ -8,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: free-connect-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -15,6 +20,9 @@ jobs:
     steps:
       - name: Get project
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -24,21 +32,43 @@ jobs:
       - name: Run FREE CONNECT
         run: python engine.py
 
-
-      - name: Save results
+      - name: Save results safely
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
+          set -e
+
+          mkdir -p "$RUNNER_TEMP/free-connect-output"
+          cp -a output/. "$RUNNER_TEMP/free-connect-output/"
+
           git config user.name "FREE CONNECT Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add output/
+          for attempt in 1 2 3; do
+            echo "Save attempt: $attempt"
 
-          if ! git diff --cached --quiet; then
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+
+            mkdir -p output
+            cp -a "$RUNNER_TEMP/free-connect-output/." output/
+
+            git add output/
+
+            if git diff --cached --quiet; then
+              echo "No changes to save"
+              exit 0
+            fi
+
             git commit -m "Update FREE CONNECT subscriptions"
-            git fetch origin "${GITHUB_REF_NAME}"
-            git rebase "origin/${GITHUB_REF_NAME}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          else
-            echo "No changes to save"
-          fi
 
-   
+            if git push origin "HEAD:$BRANCH"; then
+              echo "Results saved successfully"
+              exit 0
+            fi
+
+            echo "Push failed. Retrying..."
+          done
+
+          echo "Could not save results after 3 attempts"
+          exit 1
