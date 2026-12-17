@@ -4,40 +4,40 @@ Sources loaded: 2
 Candidates: 2059
 Unique found: 2059
 Unique tested: 600
-TCP reachable: 591
+TCP reachable: 590
 Selected: 30
 Test rounds: 2
-Elapsed: 7.2s
-Selected protocols: ss: 2, trojan: 13, vless: 15
+Elapsed: 6.83s
+Selected protocols: ss: 8, trojan: 14, vless: 8
 Note: GitHub runner test, not SIM/Wi-Fi test.
 
-1. [vless] 1 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@199.232.8.111:443/?type=ws&encryption=none&flow=&security=tls&sni=behdasht.hrtc.ir
-2. [vless] 1 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@199.232.0.177:443/?type=ws&encryption=none&flow=
-3. [vless] 1 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@199.232.197.231:80/?type=ws&encryption=none&flow=&host=aliii.ir&path=%2FkptMTT8pTmxLWsoJ%3Fed%3D2560
-4. [trojan] 1 ms | 2/2 success | trojan://N0sz8xFag17qPmEkfg6v-WNV3GEG5hO4@153.52.255.120:443?security=tls&sni=sapatapanel-production-9b067995.up.railway.app&type=ws&host=sapatapanel-production-9b067995.up.railway.app&path=/live/65c3f6ee-6af1-491c-9e10-45691adf3e9c?ed=2560&fp=safari&alpn=http/1.1&allowInsecure=0#🔒
-5. [trojan] 1 ms | 2/2 success | trojan://Trojan-Hqv2rayNG@151.101.130.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&path=%2F&security=tls&sni=speedtest.net
-6. [vless] 1 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@199.232.0.178:443/?type=ws&encryption=none&flow=&host=behdasht.hrtc.ir&path=%2FH%3Fed%3D2560&security=tls&sni=behdasht.hrtc.ir&alpn=h2%2Chttp%2F1.1&fp=randomized
-7. [trojan] 1 ms | 2/2 success | trojan://MiTiVPN@167.82.76.27:443?security=tls&sni=ssl.fastly.com&type=ws&host=mitivpn---ss--s---mitivpn-3.global.ssl.fastly.net&path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&fp=chrome&alpn=http/1.1&allowInsecure=0#🔒
-8. [ss] 2 ms | 2/2 success | ss://b2593749-691c-428c-9481-14979cba3446@31.43.179.170:443?path=%2Fproxyip%3Dus.xiabibi.cf&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;type=ws&amp;allowInsecure=0&amp;sni=xi.tbv.ccwu.cc#[11915][KZ][0][SS][None][shh_proxy][2026-09-19][2026-12-13
-9. [vless] 2 ms | 2/2 success | vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@141.101.120.20:8880?type=ws&encryption=none&flow=&host=reedfree8mah...#CF%E4%B8%AD%E8%BD%AC_1216232501
-10. [vless] 2 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@172.67.73.98:2053?security=tls&sni=gU-2r-E35m-eO-2rTT-3f-b-CDq-2G4t-t5-Hdr4-6Yvd-35gH-dwE64-w.pAGes.Dev&type=ws&host=gU-2r-E35m-eO-2rTT-3f-b-CDq-2G4t-t5-Hdr4-6Yvd-35gH-dwE64-w.pAGes.Dev&fp=chrome&alpn=h2
-11. [ss] 2 ms | 2/2 success | ss://31f1db9f-2708-48f2-b1ba-f1d6e0098409@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&amp;path=%2F&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=italyma.global.ssl.fastly.net.&amp;type=ws&amp;allowInsecure=0&amp;sni=firefox.com#[1447][US][0][SS][None][Outline_Vpn][2026-10-17][2026-12-13
-12. [vless] 2 ms | 2/2 success | vless://b5441b0d-2147-4898-8a6a-9b2c87f58382@45.81.58.202:8880?type=ws&host=bitget1.asdasd.click&path=%2F%3Fed%3D2560#🔒
-13. [vless] 2 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@199.232.3.27:443/?type=ws&encryption=none&flow=&host=behdasht.hrtc.ir&path=%2FH%3Fed%3D2560&security=tls&sni=behdasht.hrtc.ir&alpn=h2%2Chttp%2F1.1&fp=randomized
-14. [vless] 2 ms | 2/2 success | vless://8a4fc1ea-4971-4d6a-ab66-b1d56b68f580@104.16.106.32:2083/?type=grpc&amp;encryption=none&amp;flow=&amp;serviceName=%40IRAN_V2RAY1&amp;security=tls&amp;sni=iran.kosbabaarzhang.fun&amp;fp=safari
-15. [trojan] 2 ms | 2/2 success | trojan://ttfang@45.40.153.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-16. [trojan] 2 ms | 2/2 success | trojan://NISHIKUITAN222@173.245.58.132:443/?type=tcp&security=tls&allowInsecure=1
-17. [trojan] 2 ms | 2/2 success | trojan://ttfang@45.40.150.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-18. [trojan] 2 ms | 2/2 success | trojan://humanity@212.183.88.136:443/?type=ws&host=www.calmlunch.com&path=%2Fassignment&security=tls&sni=www.calmlunch.com#-%3EFR%2B%28%40DeamNet_Proxy%29%20%28102%29
-19. [vless] 2 ms | 2/2 success | vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.45.4:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1216232330
-20. [trojan] 2 ms | 2/2 success | trojan://ttfang@45.40.146.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-21. [trojan] 2 ms | 2/2 success | trojan://ttfang@5.10.244.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-22. [trojan] 2 ms | 2/2 success | trojan://auto@104.20.19.232:443/?type=ws&security=tls
-23. [trojan] 2 ms | 2/2 success | trojan://MiTiVPN@167.82.96.58:443?security=tls&sni=ssl.fastly.com&type=ws&host=mitivpn-ss-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net&path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&fp=chrome&alpn=http/1.1&allowInsecure=0#🔒
-24. [vless] 2 ms | 2/2 success | vless://1a79d43f-b41c-496b-a241-dcbeefa81f0e@88.216.66.251:8880?sni=Telegram-channel-WangCai2&type=ws&host=0926.qiang2000.link&path=/Telegram#🔒
-25. [trojan] 2 ms | 2/2 success | trojan://NISHIKUITAN111@45.131.211.23:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
-26. [vless] 2 ms | 2/2 success | vless://a13df940-020c-465f-bc89-ee5279b5cd6a@206.238.236.167:443?type=ws&encryption=none&flow=&path=%2Fblue&security=tls&sni=hj.kpcloud.eu.org#%E6%96%B0%E5%8A%A0%E5%9D%A1_121623256
-27. [vless] 2 ms | 2/2 success | vless://8c17092b-4d89-44e3-9dcb-a00c2bf28827@104.17.119.85:80/?type=ws&encryption=none&flow=&host=aymng.bahareh.dpdns.org&path=%2F%3Fed%3D2560
-28. [trojan] 2 ms | 2/2 success | trojan://Watashi_VPN@172.64.149.134:8443/?type=ws&host=t-watashi-r-jacket-o-people-jan.watashi-java.ir&path=%2F&security=tls&sni=t-watashi-r-jacket-o-people-jan.watashi-java.ir
-29. [vless] 2 ms | 2/2 success | vless://20bbb174-f7c3-417a-84b7-0a0a5ffa45c8@104.16.226.51:443?type=ws&encryption=none&flow=&host=xxx.66500-280b-471c-b2b8-d68b7f9960005.workers.dev&path=%2F%3Fed%3D2048&security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960005.workers.dev&alpn=h3%2Ch2&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1216122644
-30. [vless] 2 ms | 2/2 success | vless://130add98-f232-406d-8bab-a6b61293db07@104.18.34.135:2053?&security=tls&fp=chrome&sni=magic2vpn.cc.cd&type=ws&headerType=none&host=magic2vpn.cc.cd&path=%2Fproxyip%3DProxyIP.JP.CMLiussss.net#CF%E4%B8%AD%E8%BD%AC_1216232413
+1. [vless] 6 ms | 2/2 success | vless://12e8b45a-24b4-4fe6-95eb-cb626ba341bc@104.20.1.252:8880/?type=ws&encryption=none&flow=&host=fuckthisRezhim.decoreland.ir.&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%3Adafei.de%20%E5%BE%B7%E5%9B%BD%2028
+2. [trojan] 6 ms | 2/2 success | trojan://blue2024@104.19.167.20:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1
+3. [ss] 6 ms | 2/2 success | ss://13fa0037-5480-446b-8885-714e424677fb@104.16.145.82:80/?type=ws&encryption=none&flow=&host=black-wind-7f73lb.jewefe6869.workers.dev&path=%2F%3Fed%3D2560#%40Hope_Net-join-us-on-Telegram
+4. [vless] 6 ms | 2/2 success | vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@104.18.40.152:2087?security=tls&type=ws&path=/&host=faxf32gkfzoxqv.fx6hsv0.ccwu.cc&ed=2560&packetEncoding=xudp&sni=faxf32gkfzoxqv.fx6hsv0.ccwu.cc&fp=chrome&encryption=none#%F0%9F%87%AB%F0%9F%87%B7FR_374%7C1.9MB%2Fs%7CM002-260618%2001
+5. [trojan] 6 ms | 2/2 success | trojan://NISHIKUITAN222@190.93.244.126:443/?type=tcp&security=tls&allowInsecure=1
+6. [ss] 6 ms | 2/2 success | ss://e4e7b149-8bd8-4266-8cbb-0987604dbc87@31.43.179.131:443?encryption=none&amp;security=tls&amp;type=ws&amp;sni=toujiediansigema.5112233.xyz&amp;host=toujiediansigema.5112233.xyz&amp;path=tg%40juzibaipiao%e5%81%b7%e8%8a%82%e7%82%b9%e6%ad%bb%e5%90%97#[13577][KZ][0][SS][None][yaney_01][2024-02-27][2026-12-13
+7. [trojan] 6 ms | 2/2 success | trojan://Trevely@108.162.193.110:443/?type=tcp&security=tls&sni=trojan.trevely.us.kg
+8. [ss] 6 ms | 2/2 success | ss://094af2f8-b421-4d0c-a96c-00625147a30c@63.141.128.13:8080/?type=ws&encryption=none&flow=&path=%2FJoin-ZEDMODEON-ZEDMODEON-ZEDMODEON-bia-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%F0%9F%94%93%20VLESS%20%7C%20%40jiedianf%20%5B4%5D
+9. [ss] 6 ms | 2/2 success | ss://1d399c5a-1c32-4fff-a4d0-d78fd3328a4c@162.159.152.200:443/?type=ws&encryption=none&flow=&host=pages.teasalo.cloudns.org&path=%2F%3Fed%3D2560&security=tls&sni=pages.teasalo.cloudns.org&alpn=h3&fp=random#%40Hope_Net-join-us-on-Telegram
+10. [trojan] 6 ms | 2/2 success | trojan://auto@104.20.17.180:443/?type=ws&security=tls
+11. [trojan] 6 ms | 2/2 success | trojan://blue2024@104.129.167.128:443/?type=tcp&security=tls&sni=ta.promote.icu
+12. [vless] 6 ms | 2/2 success | vless://7b102311-43fd-4e8f-877e-8090623c101d@104.17.111.27:8443?security=tls&type=ws&path=/&host=round-art-52ee.eadfgv.workers.dev&packetEncoding=xudp&sni=round-art-52ee.eadfgv.workers.dev&fp=chrome&encryption=none#%F0%9F%87%AB%F0%9F%87%B7FR_1378%7C1.4MB%2Fs%7CB007-260618%2001
+13. [trojan] 6 ms | 2/2 success | trojan://humanity@104.18.12.149:443?sni=www.ignitelimit.com&type=ws&path=/assignment&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_240%7C1.4MB%2Fs%7CC002-260622%2001
+14. [vless] 6 ms | 2/2 success | vless://2f0bcd99-3751-4d9d-acd4-e67b2a38c828@195.85.23.225:443/?type=ws&encryption=none&flow=&security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960006.workers.dev#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
+15. [vless] 6 ms | 2/2 success | vless://583ceab3-4022-4553-9158-9bedc625ad4e@89.116.161.177:8880/?type=ws&encryption=none&flow=&host=ip.langmanshanxi.top&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2%20%2F%3Fed%3D2560#%F0%9F%92%8D95%40oneclickvpnkeys
+16. [trojan] 6 ms | 2/2 success | trojan://blue2024@104.18.139.97:443/?type=tcp&security=tls&sni=td.promote.icu
+17. [vless] 6 ms | 2/2 success | vless://2b7a122f-f6ff-4860-a919-7bf51be03c02@45.67.215.17:443?security=tls&type=xhttp&path=%2F&host=mama51.baklajann.ru&packetEncoding=xudp&sni=mama51.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none#%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6_121709217
+18. [trojan] 6 ms | 2/2 success | trojan://auto@162.159.44.176:443/?type=ws&host=trojanmz.pages.dev...&path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560&security=tls&sni=trojanmz.pages.dev
+19. [vless] 6 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@104.17.80.176:443/?type=ws&encryption=none&flow=&host=20fb0424.bpb-worker-panel-1xd.pages.dev&path=%2F%40Azarakhsh_Proxy%3Fed%3D2560&security=tls&sni=20Fb0424.bpB-wORKer-PAnEl-1xd.pages.deV&alpn=h2%2Chttp%2F1.1&fp=randomized#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF
+20. [ss] 6 ms | 2/2 success | ss://23fe1dc6-56e3-45b9-b5e5-f6762c4ba1d0@104.16.97.52:443/?type=ws&encryption=none&flow=&host=kexuesw.jiahe.buzz#%40Hope_Net-join-us-on-Telegram
+21. [trojan] 6 ms | 2/2 success | trojan://amclubs@154.83.2.61:8443/?type=ws&path=%2F%3Fed%3D2560&security=tls&sni=tran.amclubstest.nyc.mn
+22. [ss] 6 ms | 2/2 success | ss://Telegram-ipV2Ray-sqp@185.146.173.58:2052?path=/Telegram-ipV2Ray?ed=2048&amp;security=none&amp;encryption=none&amp;host=Ch.1.V2rayV2ray-_-_-V2ray.Zemestanil.Ir.&amp;type=ws#[7661][SE][0][SS][None][Hope_Net][2026-09-17][2026-12-16
+23. [trojan] 6 ms | 2/2 success | trojan://MiTiVPN@104.17.112.113:443?type=ws&security=tls&path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2Fsw---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN&host=ssssw-MiTiVPN--MiTiVPN--MiTiVPN---MiTiVPN--MiTiVPN--MiTiVPN.S88R.iR&sni=sws-MiTiVPN--MiTiVPN--MiTiVPN---MiTiVPN--MiTiVPN--MiTiVPN.S88R.iR&alpn=http%2F1.1&fp=chrome&insecure=1&allowInsecure=1
+24. [ss] 6 ms | 2/2 success | ss://2cd6ed0f-636e-4e6c-9449-5a263d7a0fa5@199.212.90.22:443?path=%2Ftg%40zdyz2&amp;security=tls&amp;encryption=none&amp;type=ws&amp;sni=cfed.tgzdyz2.top#[1205][NL][0][SS][None][Hope_Net][2026-09-16][2026-12-13
+25. [trojan] 6 ms | 2/2 success | trojan://auto@104.20.18.131:443/?type=ws&host=b96ef9ae.trojanfree-76s.pages.dev&path=%2Fb96ef9ae.trojanfree-76s.pages.dev%2F&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
+26. [ss] 6 ms | 2/2 success | ss://06e4425e-a8cb-4b63-929f-2105604ab0a9@172.64.35.169:443/?type=ws&encryption=none&flow=&host=vb.ylks0033.dpdns.org&path=%2F%3Fed%3D2560&security=tls&sni=vb.ylks0033.dpdns.org#%40Hope_Net-join-us-on-Telegram
+27. [trojan] 6 ms | 2/2 success | trojan://auto@104.20.19.52:443/?type=ws&path=%2Fb96ef9ae.trojanfree-76s.pages.dev%2F&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
+28. [trojan] 6 ms | 2/2 success | trojan://bf7e1009-1574-44f7-86df-6cbecd338477@172.66.47.106:443/?type=ws&path=%2FTelegram%40V2ray_...&security=tls&sni=pardazeshvpn-tg18.pages.dev
+29. [vless] 6 ms | 2/2 success | vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@104.18.42.163:2053?security=tls&type=ws&path=/&host=fx3h2kf8xn.fx6hsv0.ccwu.cc&packetEncoding=xudp&sni=fx3h2kf8xn.fx6hsv0.ccwu.cc&fp=chrome&encryption=none#%F0%9F%87%AB%F0%9F%87%B7FR_1925%7C1.8MB%2Fs%7CS004-260618%2001
+30. [trojan] 6 ms | 2/2 success | trojan://blue2024@173.245.49.143:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg
