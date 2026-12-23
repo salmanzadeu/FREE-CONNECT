@@ -4,40 +4,40 @@ Sources loaded: 2
 Candidates: 2059
 Unique found: 2059
 Unique tested: 600
-TCP reachable: 591
+TCP reachable: 578
 Selected: 30
 Test rounds: 2
-Elapsed: 7.18s
-Selected protocols: trojan: 24, vless: 6
+Elapsed: 7.88s
+Selected protocols: ss: 2, trojan: 26, vless: 2
 Note: GitHub runner test, not SIM/Wi-Fi test.
 
-1. [trojan] 5 ms | 2/2 success | trojan://Aimer@154.218.15.250:2083/?type=tcp&security=tls&sni=agept.ambercc.filegear-sg.me&allowInsecure=1
-2. [vless] 5 ms | 2/2 success | vless://30610baf-4645-4c7b-9a22-0d0a0a79eab5@172.64.149.209:443?security=tls&type=ws&path=/glasspanel/guest000_0_5de14443985f/&host=mao.kipfel.kdns.fr&packetEncoding=xudp&sni=mao.kipfel.kdns.fr&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1219183730
-3. [trojan] 5 ms | 2/2 success | trojan://auto@104.21.72.108:443/?type=ws&host=esetsecuritylicense1.cxlrazo.workers.dev&path=%2F&security=tls&sni=esetsecuritylicense1.cxlrazo.workers.dev
-4. [vless] 5 ms | 2/2 success | vless://3c5f522d-6695-474f-abcf-2b1a65d503fa@104.21.83.194:443?type=ws&host=sg.lovehk.xyz&path=/Singapore1fp=chrome&security=tls#CF%E4%B8%AD%E8%BD%AC_1219183782
-5. [trojan] 5 ms | 2/2 success | trojan://blue2024@104.16.105.39:443/?type=ws&host=ta.promote.icu&path=%2F%3Fed%3D2560&security=tls&sni=ta.promote.icu
-6. [trojan] 5 ms | 2/2 success | trojan://ttfang@66.81.247.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-7. [trojan] 5 ms | 2/2 success | trojan://Telegram_healer_config@172.67.191.121:443?sni=47hr9Isj-655383SND63hjaP38q6t.K-f3VpqALtfSxbtAXe.WORKerS.dev&type=ws&path=/tr/V2VWNDZAAEIdXVjOCkLfJnefnR5Pum?ed=2560&alpn=http/1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_1274%7C705KB%2Fs%7CB007-260618%2001
-8. [trojan] 5 ms | 2/2 success | trojan://blue2024@104.16.44.207:443/?type=tcp&security=tls&sni=ha.lii2010.us.kg&allowInsecure=1
-9. [trojan] 5 ms | 2/2 success | trojan://Aimer@172.66.206.60:2087/?type=ws&host=epccj.ambercc.filegear-sg.me&path=%2F&security=tls&sni=epccj.ambercc.filegear-sg.me
-10. [trojan] 5 ms | 2/2 success | trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.148.248:8443?sni=tjsp.hhxaf.cc.cd&fp=chrome&type=ws&host=tjsp.hhxaf.cc.cd&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8-BC8D3E62
-11. [trojan] 5 ms | 2/2 success | trojan://ttfang@45.12.31.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-12. [vless] 5 ms | 2/2 success | vless://ba2b8534-f500-453f-9a33-9c9038f0a40d@104.17.225.199:443?security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960005.workers.dev&type=ws&host=xxx.66500-280b-471c-b2b8-d68b7f9960005.workers.dev&path=%2F%3Fed%3D2048&fp=chrome&alpn=h3%2Ch2#
-13. [vless] 5 ms | 2/2 success | vless://48198295-b7ba-4b5c-8d85-085d55a6c869@141.101.120.151:443?security=tls&sni=aj.ylks.xyz&type=ws&host=aj.ylks.xyz&path=%2F%3Fed%3D2048#
-14. [trojan] 5 ms | 2/2 success | trojan://Aimer@154.197.64.173:2053/?type=ws&host=epccj.ambercc.filegear-sg.me&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=epccj.ambercc.filegear-sg.me&alpn=h3&fp=randomized
-15. [trojan] 5 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.217.23:443/?type=tcp&security=tls&allowInsecure=1
-16. [trojan] 5 ms | 2/2 success | trojan://Aimer@104.21.235.194:443/?type=tcp&security=tls&sni=epccf.ambercc.filegear-sg.me
-17. [trojan] 5 ms | 2/2 success | trojan://ttfang@45.40.146.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-18. [vless] 5 ms | 2/2 success | vless://a13df940-020c-465f-bc89-ee5279b5cd6a@198.62.62.64:443?security=tls&sni=ld.ylks.us.kg&type=ws&host=ld.ylks.us.kg&path=%2F%3Fed%3D2560#
-19. [trojan] 5 ms | 2/2 success | trojan://Aimer@199.34.228.164:2087/?type=tcp&security=tls&sni=ngepx.ambercc.filegear-sg.me
-20. [trojan] 5 ms | 2/2 success | trojan://humanity@165.215.250.14:443?sni=www.ignitelimit.com&allowInsecure=1&type=ws&path=/assignment&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_101%7C4.1MB%2Fs%7CB007-260618%2001
-21. [trojan] 5 ms | 2/2 success | trojan://tg-dns68@162.159.152.39:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org
-22. [trojan] 5 ms | 2/2 success | trojan://humanity@172.66.40.99:443?path=%2Fassignment&amp;security=tls&amp;alpn=http%2F1.1&amp;insecure=0&amp;host=www.trusteeforward.com&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=www.trusteeforward.com#[1337][US][0][TROJAN][None][vpn_tehran][2026-10-31][2026-12-22
-23. [vless] 5 ms | 2/2 success | vless://c3708323-48fe-49c2-aaef-84d0a4cd12ff@170.114.45.159:443?security=tls&sni=3my2cynahdu6esnujyt3kd0onc3orjj5nuhqvmoqqbd0sj-dyc.15zyyu2.workers.Dev&type=ws&host=3my2cynahdu6esnujyt3kd0onc3orjj5nuhqvmoqqbd0sj-dyc.15zyyu2.workers.Dev&path=%2F#
-24. [trojan] 5 ms | 2/2 success | trojan://0b5fa773-6f37-4134-87d4-0c349742b6f6@104.21.43.90:443?sni=app-538961.user-y0o4gm.workers.dev&allowInsecure=1&type=ws&path=/&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_2212%7C653KB%2Fs%7CM003-260806%2001
-25. [trojan] 5 ms | 2/2 success | trojan://ttfang@45.131.5.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
-26. [trojan] 5 ms | 2/2 success | trojan://auto@104.20.21.101:443/?type=ws&host=b96ef9ae.trojanfree-76s.pages.dev&path=%2Fb96ef9ae.trojanfree-76s.pages.dev%2F&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
-27. [trojan] 5 ms | 2/2 success | trojan://auto@104.20.19.220:443/?type=ws&host=b96ef9ae.trojanfree-76s.pages.dev&path=%2Fb96ef9ae.trojanfree-76s.pages.dev%2F&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
-28. [trojan] 5 ms | 2/2 success | trojan://Aimer@172.66.207.17:2083/?type=tcp&security=tls&sni=epmf.ambercc.filegear-sg.me
-29. [trojan] 5 ms | 2/2 success | trojan://Aimer@206.238.236.137:8443/?type=tcp&security=tls&sni=ngepx.ambercc.filegear-sg.me
-30. [trojan] 5 ms | 2/2 success | trojan://auto@104.20.19.103:443/?type=tcp&security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev
+1. [trojan] 1 ms | 2/2 success | trojan://MiTiVPN@167.82.96.58:443?security=tls&sni=ssl.fastly.com&type=ws&host=mitivpn-ss-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net&path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FNLSs---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN&fp=chrome&alpn=http%2F1.1&allowInsecure=0#🔒
+2. [ss] 1 ms | 2/2 success | ss://0058c215-ab1e-400c-a403-b5b2fda7e846@151.101.194.219:80?path=%2F&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#US🇺🇸
+3. [trojan] 1 ms | 2/2 success | trojan://A4sQa31D5CAaCPUwgRl81w@90.98.22.163:443?security=tls&sni=cdn.akamai.steamstatic.com&type=xhttp&host=109hzdgypyx2.global.ssl.fastly.net&path=%2F&allowInsecure=0#🔒
+4. [trojan] 1 ms | 2/2 success | trojan://dca7418d-6454-48f9-ac6b-9e586ca40a1c@151.101.130.228:80?security=none&type=ws&host=wWw.SpEeDtEsT.NeT.ZuLa.aIr.IkCoSaLeS.iR.D662599.v17.TzZLiMitTNeWz.NeT#🔒
+5. [trojan] 2 ms | 2/2 success | trojan://MiTiVPN@151.101.194.172:80?security=none&type=ws&host=s1-mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net&path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2Fgb---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN#🔒
+6. [trojan] 2 ms | 2/2 success | trojan://MITIVPN@199.232.2.79:443?path=%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%3DGE&amp;security=tls&amp;alpn=http%2F1.1&amp;insecure=1&amp;host=mitivpn----a.global.ssl.fastly.net&amp;fp=chrome&amp;type=ws&amp;allowInsecure=1&amp;sni=ssl.fastly.com
+7. [trojan] 2 ms | 2/2 success | trojan://q40A_5jyfqg8X1i__GcNfA@90.98.49.56:443?security=tls&sni=office.net&type=xhttp&host=qn84t2wl4qud.global.ssl.fastly.net&path=%2F&fp=chrome#🔒
+8. [trojan] 2 ms | 2/2 success | trojan://MiTiVPN@199.232.1.2:80?security=none&type=ws&host=s4-mitivpn--mitivpn------mitivpn.global.ssl.fastly.net&path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FSG---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN#🔒
+9. [trojan] 2 ms | 2/2 success | trojan://q40A_5jyfqg8X1i__GcNfA@90.98.19.170:443?security=tls&sni=office.net&type=xhttp&host=jdtznin50fel.global.ssl.fastly.net&path=%2F&fp=chrome#🔒
+10. [trojan] 2 ms | 2/2 success | trojan://MITIVPN@199.232.22.39:443?path=%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%3Du--s&amp;security=tls&amp;alpn=http%2F1.1&amp;insecure=0&amp;host=mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=ssl.fastly.com
+11. [vless] 2 ms | 2/2 success | vless://%58pnTeam-12@199.232.78.170:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=Appxdn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com
+12. [trojan] 2 ms | 2/2 success | trojan://f8bb4ae1-2358-4a76-ab75-2a6bc94272d6@151.101.130.228:443?security=tls&sni=pscresearch.faculty.ucdavis.edu&type=ws&host=hgc6rct87gy.com&path=ws%2F%3Fed%3D2048#🔒
+13. [trojan] 8 ms | 2/2 success | trojan://blue2024@104.19.90.210:443?sni=hb.lii2010.us.kg&type=ws&host=hb.lii2010.us.kg&allowInsecure=1#🔒
+14. [trojan] 8 ms | 2/2 success | trojan://Telegram-frev2ray@104.17.234.12:443/?type=ws&host=1.2.3.4.5.6.7.8.9.10.www.speedtest.net.frev2ray.abrha.co.za&security=tls&sni=1.2.3.4.5.6.7.8.9.10.www.speedtest.net.frev2ray.abrha.co.za
+15. [trojan] 8 ms | 2/2 success | trojan://ttfang@14.102.228.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
+16. [trojan] 8 ms | 2/2 success | trojan://r8CTEc4F7K@172.67.196.170:2083?security=tls&sni=speedtestneternanewsggffnetemailcloudflarecomexpresstvsoft98ir.expresstv.ggff.net&type=tcp#🔒
+17. [trojan] 8 ms | 2/2 success | trojan://Aimer@103.116.7.152:2096/?type=tcp&security=tls&sni=epccs.ambercc.filegear-sg.me
+18. [trojan] 8 ms | 2/2 success | trojan://blue2024@104.26.11.222:443?security=tls&sni=tc.promote.icu&type=tcp#🔒
+19. [trojan] 8 ms | 2/2 success | trojan://auto@104.17.147.22:2087?security=tls&sni=abbas.ab841vpn.workers.dev&type=ws&host=abbas.ab841vpn.workers.dev&path=%2F%3Fed%3D2560&fp=randomized#🔒
+20. [trojan] 8 ms | 2/2 success | trojan://ttfang@45.40.150.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me
+21. [trojan] 8 ms | 2/2 success | trojan://Aimer@104.19.4.237:8443/?type=tcp&security=tls&sni=epmf.ambercc.filegear-sg.me
+22. [trojan] 8 ms | 2/2 success | trojan://Aimer@162.159.128.139:443/?type=ws&security=tls&sni=epcca.ambercc.filegear-sg.me
+23. [trojan] 8 ms | 2/2 success | trojan://NISHIKUITAN222@172.67.109.123:443/?type=tcp&security=tls
+24. [trojan] 8 ms | 2/2 success | trojan://trojan@104.18.5.250:2053?security=tls&sni=ana-service-anaservice--anaservice-antenircomorg.fmwlmluu.workers.dev&type=ws&host=ana-service-anaservice--anaservice-antenircomorg.fmwlmluu.workers.dev&path=%2F%3Fed%3D2560#🔒
+25. [vless] 8 ms | 2/2 success | vless://19be7308-1f67-4f47-a09a-48543a741f12@194.76.18.109:2082?type=httpupgrade&encryption=none&flow=&host=Join-bede-CONFIGT.wordperessweb.ir&path=%2FChannel-CONFIGT%3Fed%3D2082#%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6_122319056
+26. [ss] 8 ms | 2/2 success | ss://0792bb58-36ac-451e-a629-e363e53da93b@104.21.18.38:443/?type=ws&encryption=none&flow=&host=kafka.eula.cloudns.org&path=%2F%3Fed%3D2048&security=tls&sni=kafka.eula.cloudns.org&alpn=http%2F1.1&fp=random#%40Hope_Net-join-us-on-Telegram
+27. [trojan] 8 ms | 2/2 success | trojan://Aimer@162.120.94.232:8443/?type=tcp&security=tls&sni=ngepy.ambercc.filegear-sg.me
+28. [trojan] 8 ms | 2/2 success | trojan://humanity@104.17.177.143:443?sni=www.ignitelimit.com&type=ws&path=/assignment&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_987%7C765KB%2Fs%7CC002-260622%2001
+29. [trojan] 8 ms | 2/2 success | trojan://NISHIKUITAN222@198.41.207.134:443/?type=tcp&security=tls
+30. [trojan] 8 ms | 2/2 success | trojan://auto@104.20.17.74:443?security=tls&sni=b96ef9ae.trojanfree-76s.pages.dev&type=ws&host=b96ef9ae.trojanfree-76s.pages.dev&path=/b96ef9ae.trojanfree-76s.pages.dev/#🔒
