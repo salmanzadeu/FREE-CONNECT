@@ -1,43 +1,43 @@
 FREE CONNECT V3
 ====================
 Sources loaded: 2
-Candidates: 1672
-Unique found: 1672
+Candidates: 1752
+Unique found: 1752
 Unique tested: 600
-TCP reachable: 562
+TCP reachable: 555
 Selected: 30
 Test rounds: 2
-Elapsed: 9.35s
-Selected protocols: ss: 4, trojan: 3, vless: 23
+Elapsed: 12.51s
+Selected protocols: ss: 2, trojan: 5, vless: 23
 Note: GitHub runner test, not SIM/Wi-Fi test.
 
-1. [ss] 5 ms | 2/2 success | ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.122.95:19999#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
-2. [vless] 5 ms | 2/2 success | vless://96a1b724-68d2-4f4d-ab25-38ecd83577bc@160.153.0.131:8443?security=tls&sni=HdWyNdJd78.kHoSgElBaLaToChIpAs-nAdIdAmEt.cOm&type=ws&host=HdWyNdJd78.kHoSgElBaLaToChIpAs-nAdIdAmEt.cOm&path=/#🔒
-3. [vless] 5 ms | 2/2 success | vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@45.131.4.123:80?security=none&sni=redfree8.pooriashop.ir&type=ws&host=redfree8.pooriashop.ir&path=Telegram%40WangCai2%2F%3Fed#🔒
-4. [vless] 5 ms | 2/2 success | vless://2b4bed25-a5ef-439d-93b1-395b7bcec58b@45.131.6.179:80?sni=workerr.dimon22287.workers.dev&type=ws&path=Telegram%40WangCai2%2F%3Fed#🔒
-5. [vless] 6 ms | 2/2 success | vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@104.16.96.168:443?security=tls&type=ws&path=/&host=hhlfy.twiladaphne.ndjp.net&packetEncoding=xudp&sni=hhlfy.twiladaphne.ndjp.net&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1228033018
-6. [trojan] 6 ms | 2/2 success | trojan://2YDH6ktJOt@172.67.161.74:8443/?type=ws&host=support.sabapardaziran.ir&path=%2F%40M3...&security=tls&sni=support.sabapardaziran.ir#4Jadi-4a66b6e3f2
-7. [ss] 6 ms | 2/2 success | ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.86.135.35:19999#US-003%20US_1721%20874KB%2Fs%20B007-260618%20%5B494325c624e2%5D
-8. [vless] 6 ms | 2/2 success | vless://ccff34b1-44fd-478d-bc0e-5111cb11f5be@173.245.58.100:443?security=tls&sni=cr7.medicaldream.ir&type=ws&host=cr7.medicaldream.ir&fp=chrome#🔒
-9. [vless] 6 ms | 2/2 success | vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@104.18.46.234:80?security=none&type=ws&path=/?ed=2560security=tls&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&packetEncoding=xudp#CF%E4%B8%AD%E8%BD%AC_1228032874
-10. [vless] 6 ms | 2/2 success | vless://c88b1fb9-e2dd-4713-b670-a84aae1386be@188.114.96.166:443?security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960012.workers.dev&type=ws&host=xxx.66500-280b-471c-b2b8-d68b7f9960012.workers.dev&fp=chrome&alpn=h3,h2#🔒
-11. [vless] 6 ms | 2/2 success | vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.113.156:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1228032866
-12. [vless] 6 ms | 2/2 success | vless://3cd23424-7182-4f37-9461-7701917791f6@104.21.68.250:443?security=tls&type=ws&path=/vl/LoojiwDChctBr67OEQH2dfP05?ed=2560&host=node-562276409-ece9be.account12.workers.dev&packetEncoding=xudp&alpn=http/1.1&sni=NOde-562276409-eCe9Be.AcCouNT12.WORKERs.DeV&fp=chrome&encryption=none#CF%E4%B8%AD%E8%BD%AC_1228032907
-13. [vless] 6 ms | 2/2 success | vless://c0b9dd6c-9676-4cd1-9e7c-9c6ac59afd37@172.67.188.175:2096?type=grpc&encryption=none&flow=&security=tls&sni=app2.year2025appdatat.lat&alpn=h3%2Ch2%2Chttp%2F1.1#CF%E4%B8%AD%E8%BD%AC_122803299
-14. [trojan] 6 ms | 2/2 success | trojan://53249200-30ff-436f-a032-0bb00605f8f9@172.67.219.196:443/?type=tcp&security=tls&sni=3derty.852224.dpdns.org#4Nika-94b98cad7a
-15. [vless] 6 ms | 2/2 success | vless://45d14ead-50cb-4f52-a20b-457e265a07e7@172.67.71.187:80?path=/?ed=2560&security=none&encryption=none&host=auto-45d14e.taha77347734.workers.dev&type=ws#CF%E4%B8%AD%E8%BD%AC_1228032858
-16. [vless] 6 ms | 2/2 success | vless://69167084-2096-479c-a049-b4fb84121ba2@104.21.112.1:2052?type=httpupgrade&host=1a2ffe0f1abdcc1d.1a2ffe0f1abdcc1dknock.hihi.1a2ffe0f1abdcc1d.UK-XiRiX.dAnEsHkAdEoNlInE.Ir.&path=%2F%3Fed%3D1024#🔒
-17. [vless] 6 ms | 2/2 success | vless://1ac72b71-2d33-4c34-cda0-3428474c4467@172.67.133.166:2053?security=tls&flow=xtls-rprx-vision&sni=mas4jd1.shang2025.ggff.net&type=ws&host=mas4jd1.shang2025.ggff.net&path=%2F#🔒
-18. [trojan] 6 ms | 2/2 success | trojan://6884d714-d3c4-4b49-aa20-767ea92837d6@185.133.35.254:443/?type=ws&security=tls&sni=icecream.955850.xyz#4Nika-9368f07705
-19. [vless] 6 ms | 2/2 success | vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.222.101:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1228033026
-20. [vless] 6 ms | 2/2 success | vless://ba6b9e44-3ea3-405d-a9eb-d5fcda84fdda@104.21.57.88:443?security=tls&sni=Yu.irAn.pp.Ua&type=ws&host=yu.iran.pp.ua&path=%2FLdK4tlc2QASULQ4Era5IOo&fp=chrome&alpn=http%2F1.1#🔒
-21. [ss] 6 ms | 2/2 success | ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.137.44:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN326190
-22. [vless] 6 ms | 2/2 success | vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@45.131.210.57:80?security=none&sni=redfree8.pooriashop.ir&type=ws&host=redfree8.pooriashop.ir&path=Telegram%F0%9F%87%AE%F0%9F%87%B7%20%40ShadowProxy66%20%2F%3Fed%3D2560#🔒
-23. [vless] 6 ms | 2/2 success | vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.97.147:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1228033027
-24. [vless] 6 ms | 2/2 success | vless://ec8a65ad-aafc-4095-9b8c-ea10890ca629@154.92.9.30:443?security=tls&sni=rakhsh.4972616e.xyz&type=ws&host=rakhsh.4972616e.xyz&path=%2FJavid-SHAH-KingRezaPahlavi%2F%3Fed%3D2560flow%3D-udp443flow%3D-udp443flow%3D-udp443#🔒
-25. [vless] 6 ms | 2/2 success | vless://1853d1d2-1ccf-48e6-ae05-0c0bb285a8c4@104.16.19.242:8880?security=none&type=ws&host=winter-bush-f08c-ppal03.himigaw787.workers.dev&path=%2F%3F%40AZARBAYJAB1%40AZARBAYJAB1%40AZARBAYJAB1%40AZARBAYJAB1%40AZARBAYJAB1%40AZARBAYJAB1%3Fed%3D2560#🔒
-26. [vless] 6 ms | 2/2 success | vless://ee6774c0-9b19-4ff1-8b30-2da4b71977e2@162.159.143.31:443?sni=edcci.aimercc.filegear-sg.me&type=ws&allowInsecure=1#🔒
-27. [vless] 6 ms | 2/2 success | vless://807b2717-e1ac-4209-933b-b04076cddde9@206.238.237.212:443?security=tls&sni=amedo.ambercc.filegear-sg.me&type=ws&host=amedo.ambercc.filegear-sg.me&path=/?ed%3D2560#🔒
-28. [vless] 6 ms | 2/2 success | vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@130.250.137.161:443?sni=vz.bgm2024.us.kg&type=ws&host=vz.bgm2024.us.kg#🔒
-29. [vless] 6 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@172.66.46.226:2096?security=tls&sni=mahDiSERver-x1p.pageS.dEv&type=ws&host=mahDisErvEr-X1p.pages.DEv&fp=chrome&alpn=h2,http/1.1#🔒
-30. [ss] 6 ms | 2/2 success | ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.95.169:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Ashburn%20%C2%B7%20b45b6d97
+1. [vless] 2 ms | 2/2 success | vless://89b3cbba-e6ac-485a-9481-976a0415eab9@104.21.96.1:2083?security=tls&sni=HaSti.fReEaiRLAinEs.COM&type=ws&host=HaSTI.fREeAirLAineS.COm&fp=chrome&alpn=h2,http/1.1#🔒
+2. [vless] 2 ms | 2/2 success | vless://90765624-6fb5-49d6-ce81-2b1c10645319@172.67.202.155:8443?type=ws&encryption=none&flow=&host=Freedomisnear.onetwothree123.ir&path=%2Fmehdi&security=tls&sni=Freedomisnear.onetwothree123.ir&alpn=h2%2Chttp%2F1.1%2Ch3&fp=random#CF%E4%B8%AD%E8%BD%AC_1228032864
+3. [vless] 2 ms | 2/2 success | vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.67.148:80?type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=Telegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2%20#🔒
+4. [vless] 2 ms | 2/2 success | vless://9900e8bb-d01b-42a6-ba16-17f958fa0b6c@199.34.228.186:2096?security=tls&sni=bEAt.MIRaclETaxbiTS.Top.&type=ws&path=/2096/@VRayyNGvpn#🔒
+5. [vless] 2 ms | 2/2 success | vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@162.159.44.192:443?security=tls&sni=in.youlingkais.filegear-sg.me&type=ws&host=in.youlingkais.filegear-sg.me&path=%2F%3Fed%3D2560#🔒
+6. [vless] 2 ms | 2/2 success | vless://14cea04c-dbfa-4436-baa8-5a497d8f9e2c@167.82.9.225:80?security=none&type=ws&host=vistapcit.com&path=%2F%40vistav2ray---%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vistav2ray----%40vist#🔒
+7. [vless] 2 ms | 2/2 success | vless://bf5fc710-47eb-4cef-b0f6-9349f3f4d905@188.114.98.183:443?security=tls&sni=calm-bonus-748d.jixosey717.workers.dev&type=ws&host=calm-bonus-748d.jixosey717.workers.dev&path=%2F%3Fed%3D2048&fp=chrome&alpn=h3%2Ch2#🔒
+8. [vless] 2 ms | 2/2 success | vless://c5293efa-28f8-4a0f-8f34-541078970cee@199.34.228.66:443?security=tls&sni=gozargah.validbv7996.ir&type=ws&path=%2FoiBBYyE4WkprI2wD%3Fed#🔒
+9. [vless] 2 ms | 2/2 success | vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.164.83:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1228032909
+10. [trojan] 2 ms | 2/2 success | trojan://4b040268-f3a5-4136-b1a9-506012e8e3d9@104.21.3.60:443/?type=tcp&security=tls&sni=ssp1.100896.xyz#4Mohsen-fa2e67b37c
+11. [trojan] 2 ms | 2/2 success | trojan://6884d714-d3c4-4b49-aa20-767ea92837d6@185.133.35.254:443/?type=ws&security=tls&sni=icecream.955850.xyz#4Nika-9368f07705
+12. [trojan] 2 ms | 2/2 success | trojan://6884d714-d3c4-4b49-aa20-767ea92837d6@185.133.35.243:443?sni=icecream.955850.xyz&type=ws&host=icecream.955850.xyz#🔒
+13. [vless] 2 ms | 2/2 success | vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.243.154:443?&security=tls&fp=chrome&sni=senflarelink-node-0oycgn.pages.dev&type=ws&headerType=none&host=senflarelink-node-0oycgn.pages.dev&path=%2F#CF%E4%B8%AD%E8%BD%AC_1228032993
+14. [vless] 2 ms | 2/2 success | vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@162.159.12.41:2053?security=tls&type=ws&path=/fp=chrome&host=hhlfy.twiladaphne.ndjp.net&packetEncoding=xudp&sni=hhlfy.twiladaphne.ndjp.net&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1228033025
+15. [vless] 2 ms | 2/2 success | vless://e89e29b5-9a0c-4a22-b51c-b4c2a9586828@104.21.74.124:443?security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev&type=ws&host=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev&path=%2F%3Fed%3D2048&fp=chrome&alpn=h3%2Ch2#🔒
+16. [vless] 2 ms | 2/2 success | vless://d118038f-0d72-4b45-8cce-bcf237487f41@188.114.97.142:443?security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960002.workers.dev&type=ws&host=xxx.66500-280b-471c-b2b8-d68b7f9960002.workers.dev&path=%2F%3Fed%3D2048&fp=chrome&alpn=h3%2Ch2#🔒
+17. [vless] 2 ms | 2/2 success | vless://04d533ee-51ba-47cc-a703-6336470898ad@172.67.202.213:443?security=tls&sni=mhsang2c3.afsharidempire.uk&type=ws&host=mhsang2c3.afsharidempire.uk&path=/8Ku2BGY685PUNtppXQIC9t&fp=chrome&alpn=http/1.1#🔒
+18. [vless] 2 ms | 2/2 success | vless://c5293efa-28f8-4a0f-8f34-541078970cee@45.131.4.116:80?sni=gozargah.validbv7996.ir&type=ws&host=gozargah.validbv7996.ir&path=/Telegram??@WangCai2flow&allowInsecure=1#🔒
+19. [vless] 2 ms | 2/2 success | vless://61d7b154-0477-475c-9a3c-bb5947ffad55@100.62.176.71:443?encryption=none&security=tls&sni=aws26-31bb.ir-learn.com&fp=chrome&alpn=http/1.1&type=ws&path=/Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g#US
+20. [vless] 2 ms | 2/2 success | vless://d342d11e-d424-4583-b36e-524ab1f0afa4@104.27.0.62:443?security=tls&sni=a.xn--i-sx6a60i.us.kg&type=ws&host=a.xn--i-sx6a60i.us.kg&path=%2F#🔒
+21. [vless] 2 ms | 2/2 success | vless://6680846a-8a57-4dfd-9a0e-63209cfc8535@104.17.147.118:8443?security=tls&type=ws&path=/sg-amz&host=support.zoom.us.yxls.eu.cc&packetEncoding=xudp&sni=support.zoom.us.yxls.eu.cc&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1228033010
+22. [vless] 2 ms | 2/2 success | vless://18b477ab-902f-454c-9e2f-60dd4d9c3340@172.67.76.186:443?path=/&security=tls&encryption=none&insecure=0&host=sys-79d18b-341230.ezaccess11056aa.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=sys-79d18b-341230.ezaccess11056aa.workers.dev#CF%E4%B8%AD%E8%BD%AC_1228032826
+23. [ss] 2 ms | 2/2 success | ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.231.76:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN351379
+24. [vless] 2 ms | 2/2 success | vless://cfb6d9ad-7a14-4061-b159-8902fd73bb52@185.146.173.200:2095?security=none&type=ws&host=DigiV2ray---_-_---DIGIq.radioTehran.org.#AutoAiVPN656351
+25. [vless] 2 ms | 2/2 success | vless://03ae39fd-ec71-4db5-b234-94de99a6e514@104.26.14.49:443?security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev&type=ws&host=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev&path=%2F%3Fed%3D2048&fp=chrome&alpn=h3%2Ch2#🔒
+26. [trojan] 2 ms | 2/2 success | trojan://8800c518-e68a-4441-a45c-cd678n55h7%D8%AA84c8@104.21.91.112:443?security=tls&sni=jp1.sanfen001.pics&fp=&type=tcp#Notorgames_0
+27. [vless] 2 ms | 2/2 success | vless://807b2717-e1ac-4209-933b-b04076cddde9@206.238.237.212:443?security=tls&sni=amedo.ambercc.filegear-sg.me&type=ws&host=amedo.ambercc.filegear-sg.me&path=/?ed%3D2560#🔒
+28. [vless] 2 ms | 2/2 success | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.202.49.103:52014?flow=xtls-rprx-vision&fp=random&headerType=none&host=cloudflare.com&path=/&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@Ariston_ch-255ms
+29. [trojan] 2 ms | 2/2 success | trojan://2bfe58f7-da1d-45df-ab43-7c665b20ee29@104.21.17.25:443/?type=ws&host=vvvbnh.taipei102.indevs.in&path=%2F2cO5FH0xUmT9oqnbBhmKb8nOkg&security=tls&sni=vvvbnh.taipei102.indevs.in&alpn=http%2F1.1#4Kian-2312f368e8
+30. [ss] 2 ms | 2/2 success | ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.80:19999#US-050%20US_901%20855KB%2Fs%20B007-260618%20%5Ba05469d95d63%5D
